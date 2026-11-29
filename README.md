@@ -4,7 +4,7 @@ Computer Science and Film and Media Studies (Double Major) at Swarthmore College
 
 I build games and think about who they're for. I'm drawn to the places where code and storytelling meet. Alongside that, I research and write about diversity in video games.
 
-I'm looking for software engineering and game development roles starting after I graduate in 2027. You can reach me at [perciemoonie@gmail.com](mailto:perciemoonie@gmail.com).
+I'm looking for software engineering and game development roles starting after I graduate in 2027. You can reach me at [priyankamoonie@gmail.com](mailto:priyankamoonie@gmail.com).
 
 ## Featured projects
 
