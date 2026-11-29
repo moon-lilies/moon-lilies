@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Priyanka Moon!
 
-<!--
-**moon-lilies/moon-lilies** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science and Film and Media Studies (Double Major) at Swarthmore College, Class of 2027.
 
-Here are some ideas to get you started:
+I build games and think about who they're for. I'm drawn to the places where code and storytelling meet. Alongside that, I research and write about diversity in video games.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm looking for software engineering and game development roles starting after I graduate in 2027. You can reach me at [perciemoonie@gmail.com](mailto:perciemoonie@gmail.com).
+
+## Featured projects
+
+- **[AI Flight Decision System](https://github.com/moon-lilies/ai-flight-decision-system)** is a Streamlit prototype that explores when an AI should defer to a human, combining a calibrated safety classifier, uncertainty ranges, and LLM-written explanations. *(Python, scikit-learn, Streamlit)*
+- **[Before the Board](https://github.com/moon-lilies/before-the-board)** is a 2D roguelike for up to four players with online co-op. I designed the sprites and built the enemy movement, bullet tracking, collision, and death logic. *(Unity, C#, Netcode)*
+- **[Tamagotchi Simulator](https://github.com/moon-lilies/tamagotchi-simulator)** is a 3D virtual pet rendered entirely with raymarching in a GLSL shader and driven by a Qt application. *(C++, Qt 6, OpenGL, GLSL)*
+- **[Gigolo Remake](https://github.com/moon-lilies/gigolo-remake)** is a remake of a 1982 Atari 2600 game with pathfinding enemies, playable in the browser. *(Lua, TIC-80)*
+- **[Kin](https://github.com/moon-lilies/kin-game)** is a story-driven, turn-based dark fantasy RPG where I was the main programmer and writer. *(Construct 3)*
+
+## What I work with
+
+Python, C, C++, C#, Lua, GLSL, Unity, Qt and OpenGL, scikit-learn, Streamlit, Construct 3, and Git.
